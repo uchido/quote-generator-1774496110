@@ -1,0 +1,22 @@
+{
+  "name": "simple-logger",
+  "version": "1.0.0",
+  "description": "A lightweight, easy-to-use logging library for Node.js applications",
+  "main": "simple-logger.js",
+  "scripts": {
+    "start": "node example.js",
+    "test": "node example.js"
+  },
+  "keywords": [
+    "logger",
+    "logging",
+    "nodejs",
+    "console",
+    "simple"
+  ],
+  "author": "Aldos",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
